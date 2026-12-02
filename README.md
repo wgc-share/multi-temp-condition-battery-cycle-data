@@ -1,5 +1,6 @@
 # Temperature-Aware SOC Estimation Dataset
 
+Supporting "Temperature-Aware Sequential Learning for Robust Lithium-Ion Battery State-of-Charge Estimation"
 This dataset contains processed lithium-ion battery discharge segments for state-of-charge (SOC) estimation under multiple temperatures and operating conditions. The measurements were collected using 18650-type LiNi0.6Co0.2Mn0.2O2 cells on a programmable battery test platform.
 
 ## File structure
